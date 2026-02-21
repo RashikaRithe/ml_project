@@ -1,0 +1,1 @@
+Web: gunicorn flask_app:app 
